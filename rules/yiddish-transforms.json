@@ -208,7 +208,7 @@
       "description": "plural form of a umlaut noun",
       "rules": [
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -219,7 +219,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -230,7 +230,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -241,7 +241,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -252,7 +252,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -263,7 +263,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -274,7 +274,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -285,7 +285,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -296,7 +296,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -307,7 +307,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -318,7 +318,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -329,7 +329,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -340,7 +340,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -351,7 +351,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -362,7 +362,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -373,7 +373,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -384,7 +384,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -395,7 +395,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -406,7 +406,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -417,7 +417,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -428,7 +428,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -439,7 +439,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -450,7 +450,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -461,7 +461,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -472,7 +472,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -483,7 +483,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -494,7 +494,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -505,7 +505,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -516,7 +516,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -527,7 +527,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -538,7 +538,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -549,7 +549,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -560,7 +560,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -571,7 +571,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -582,7 +582,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -593,7 +593,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -604,7 +604,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -615,7 +615,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -626,7 +626,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -637,7 +637,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -648,7 +648,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -659,7 +659,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -670,7 +670,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -681,7 +681,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -692,7 +692,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -703,7 +703,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -714,7 +714,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -725,7 +725,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -792,7 +792,7 @@
       "description": "diminutive form of a noun with stem umlaut",
       "rules": [
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -803,7 +803,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -814,7 +814,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -825,7 +825,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -836,7 +836,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -847,7 +847,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -858,7 +858,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -869,7 +869,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -880,7 +880,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -891,7 +891,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -902,7 +902,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -913,7 +913,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [

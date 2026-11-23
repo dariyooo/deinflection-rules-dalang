@@ -412,7 +412,7 @@
       "description": "for/to + the",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "n_lil"
@@ -422,7 +422,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "n_lil"
@@ -432,7 +432,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "n_lil"
@@ -607,7 +607,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3134,7 +3134,7 @@
       "description": "Perfect Verb suffixes assimilating with ن",
       "rules": [
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3145,7 +3145,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3156,7 +3156,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3167,7 +3167,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3178,7 +3178,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3189,7 +3189,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3200,7 +3200,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3211,7 +3211,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3222,7 +3222,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3233,7 +3233,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3244,7 +3244,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3255,7 +3255,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3266,7 +3266,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3277,7 +3277,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3288,7 +3288,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3299,7 +3299,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3310,7 +3310,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3321,7 +3321,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3332,7 +3332,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3343,7 +3343,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3354,7 +3354,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3365,7 +3365,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3745,7 +3745,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3756,7 +3756,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3767,7 +3767,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3778,7 +3778,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3789,7 +3789,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3800,7 +3800,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3811,7 +3811,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3822,7 +3822,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3833,7 +3833,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3844,7 +3844,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3855,7 +3855,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3866,7 +3866,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3877,7 +3877,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3888,7 +3888,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3899,7 +3899,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3910,7 +3910,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3921,7 +3921,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3932,7 +3932,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3943,7 +3943,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3954,7 +3954,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3965,7 +3965,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3976,7 +3976,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3987,7 +3987,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -3998,7 +3998,7 @@
           ]
         },
         {
-          "type": "suffix",
+          "type": "other",
           "isInflected": {},
           "deinflected": "",
           "conditionsIn": [
@@ -4946,7 +4946,7 @@
       "description": "Imperfect Verb 3rd. m. sing.",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5066,7 +5066,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5186,7 +5186,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5306,7 +5306,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5426,7 +5426,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5546,7 +5546,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5666,7 +5666,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5786,7 +5786,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -5906,7 +5906,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6026,7 +6026,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6146,7 +6146,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6266,7 +6266,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6386,7 +6386,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6506,7 +6506,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6626,7 +6626,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6746,7 +6746,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6866,7 +6866,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -6986,7 +6986,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7106,7 +7106,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7226,7 +7226,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7346,7 +7346,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7466,7 +7466,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7586,7 +7586,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7706,7 +7706,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7826,7 +7826,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -7946,7 +7946,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8066,7 +8066,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8192,7 +8192,7 @@
       "description": "Imperfect Verb 3rd. f. sing.",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8312,7 +8312,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8432,7 +8432,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8552,7 +8552,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8672,7 +8672,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8792,7 +8792,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -8912,7 +8912,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9032,7 +9032,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9152,7 +9152,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9272,7 +9272,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9392,7 +9392,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9512,7 +9512,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9632,7 +9632,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9752,7 +9752,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9872,7 +9872,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -9992,7 +9992,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10112,7 +10112,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10232,7 +10232,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10352,7 +10352,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10472,7 +10472,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10592,7 +10592,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10712,7 +10712,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10832,7 +10832,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -10952,7 +10952,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -11072,7 +11072,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -11192,7 +11192,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -11312,7 +11312,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -44942,7 +44942,7 @@
       "description": "Imperfect Verb 2nd. m. sing.",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45022,7 +45022,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45102,7 +45102,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45182,7 +45182,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45262,7 +45262,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45342,7 +45342,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45422,7 +45422,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45502,7 +45502,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45582,7 +45582,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45662,7 +45662,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45742,7 +45742,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45822,7 +45822,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45902,7 +45902,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -45982,7 +45982,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46062,7 +46062,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46142,7 +46142,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46222,7 +46222,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46302,7 +46302,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46382,7 +46382,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46462,7 +46462,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46542,7 +46542,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46622,7 +46622,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46702,7 +46702,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46782,7 +46782,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46862,7 +46862,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -46942,7 +46942,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -47022,7 +47022,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -65852,7 +65852,7 @@
       "description": "Imperfect Verb 1st. sing.",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -65952,7 +65952,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66052,7 +66052,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66152,7 +66152,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66252,7 +66252,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66352,7 +66352,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66452,7 +66452,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66552,7 +66552,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66652,7 +66652,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66752,7 +66752,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66852,7 +66852,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -66952,7 +66952,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67052,7 +67052,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67152,7 +67152,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67252,7 +67252,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67352,7 +67352,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67452,7 +67452,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67552,7 +67552,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67652,7 +67652,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67752,7 +67752,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67852,7 +67852,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -67952,7 +67952,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68052,7 +68052,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68152,7 +68152,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68252,7 +68252,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68352,7 +68352,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68452,7 +68452,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68552,7 +68552,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68652,7 +68652,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68752,7 +68752,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68852,7 +68852,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -68952,7 +68952,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69052,7 +69052,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69152,7 +69152,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69252,7 +69252,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69352,7 +69352,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69458,7 +69458,7 @@
       "description": "Imperfect Verb 1st. pl.",
       "rules": [
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69558,7 +69558,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69658,7 +69658,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69758,7 +69758,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69858,7 +69858,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -69958,7 +69958,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70058,7 +70058,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70158,7 +70158,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70258,7 +70258,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70358,7 +70358,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70458,7 +70458,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70558,7 +70558,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70658,7 +70658,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70758,7 +70758,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70858,7 +70858,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -70958,7 +70958,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71058,7 +71058,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71158,7 +71158,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71258,7 +71258,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71358,7 +71358,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71458,7 +71458,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71558,7 +71558,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71658,7 +71658,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71758,7 +71758,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71858,7 +71858,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -71958,7 +71958,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
@@ -72058,7 +72058,7 @@
           ]
         },
         {
-          "type": "prefix",
+          "type": "other",
           "isInflected": {},
           "conditionsIn": [
             "iv_p"
