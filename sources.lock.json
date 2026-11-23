@@ -1,0 +1,11 @@
+{
+  "yomitan.tar.gz": {
+    "name": "yomitan.tar.gz",
+    "repo": "yomidevs/yomitan",
+    "branch": "master",
+    "path": "ext/js/language test/language",
+    "kind": "github-repo",
+    "version": "6574fa3d1be28536c61df4b9bc6119677168a693",
+    "sha256": "e7cddbdd5f45fd5b111e49c96110f5d4405315363e7cc3453a8682ba50aecc59"
+  }
+}

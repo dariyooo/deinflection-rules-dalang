@@ -2,7 +2,7 @@
  * convert.js
  *
  * Converts every *-transforms.js file found under
- * yomitan/ext/js/language/ into a matching static *.json file in rules/.
+ * $YOMITAN_DIR/ext/js/language/ into a matching static *.json file in $OUT_DIR.
  *
  * Steps for each file:
  *   1. Copy it to a temporary file in this directory.
@@ -21,9 +21,10 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { globSync } from 'fs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const LANG_DIR  = resolve(__dirname, 'yomitan/ext/js/language');
+// Set by build.py: the extracted Yomitan repo and the folder the rules are written to
+const LANG_DIR  = resolve(process.env.YOMITAN_DIR, 'ext/js/language');
 const TMP       = resolve(__dirname, 'temp-transforms.js');
-const OUT_DIR   = resolve(__dirname, 'rules');
+const OUT_DIR   = resolve(process.env.OUT_DIR);
 
 // Languages DaLang ships. Chinese has no transforms file upstream.
 const REQUIRED  = ['japanese-transforms', 'korean-transforms'];

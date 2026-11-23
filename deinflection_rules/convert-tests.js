@@ -2,7 +2,7 @@
  * convert-tests.js
  *
  * Extracts the test-case arrays from every *-transforms.test.js file in
- * yomitan/test/language/ and writes one JSON file per language into tests/.
+ * $YOMITAN_DIR/test/language/ and writes one JSON file per language into $OUT_DIR.
  *
  * Strategy (no AST parser needed):
  *   1. Copy the test file to a temp file in this directory.
@@ -31,9 +31,10 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { globSync } from 'fs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const TEST_DIR  = resolve(__dirname, 'yomitan/test/language');
+// Set by build.py: the extracted Yomitan repo and the folder the test cases are written to
+const TEST_DIR  = resolve(process.env.YOMITAN_DIR, 'test/language');
 const TMP       = resolve(__dirname, 'temp-test.js');
-const OUT_DIR   = resolve(__dirname, 'tests');
+const OUT_DIR   = resolve(process.env.OUT_DIR);
 
 mkdirSync(OUT_DIR, { recursive: true });
 
