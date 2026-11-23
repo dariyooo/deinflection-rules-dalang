@@ -1,0 +1,16 @@
+name: Update
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    uses: dariyooo/dalang-dict-utils/.github/workflows/dict-update.yml@v0.4.0
+    with:
+      node-version: "22"
+      commit-paths: "sources.lock.json rules tests"
