@@ -33,7 +33,6 @@ import { globSync } from 'fs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // Set by build.py: the extracted Yomitan repo and the folder the test cases are written to
 const TEST_DIR  = resolve(process.env.YOMITAN_DIR, 'test/language');
-const TMP       = resolve(__dirname, 'temp-test.js');
 const OUT_DIR   = resolve(process.env.OUT_DIR);
 
 mkdirSync(OUT_DIR, { recursive: true });
@@ -44,6 +43,8 @@ for (const src of sources) {
     // Derive output name: "japanese-transforms.test.js" → "japanese-transforms.json"
     const name    = basename(src, '.test.js');
     const outFile = resolve(OUT_DIR, `${name}.json`);
+    // One file per language: imports of the same URL return Node's cached module of the previous language
+    const TMP     = resolve(__dirname, `temp-test-${name}.js`);
 
     let source = readFileSync(src, 'utf8');
 
@@ -65,7 +66,7 @@ for (const src of sources) {
     writeFileSync(TMP, source, 'utf8');
 
     // ── 4. Dynamic import ─────────────────────────────────────────────────────
-    const tmpUrl = pathToFileURL(TMP).href + `?v=${Date.now()}`;
+    const tmpUrl = pathToFileURL(TMP).href;
     let mod;
     try {
         mod = await import(tmpUrl);

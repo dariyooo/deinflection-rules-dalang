@@ -23,7 +23,6 @@ import { globSync } from 'fs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 // Set by build.py: the extracted Yomitan repo and the folder the rules are written to
 const LANG_DIR  = resolve(process.env.YOMITAN_DIR, 'ext/js/language');
-const TMP       = resolve(__dirname, 'temp-transforms.js');
 const OUT_DIR   = resolve(process.env.OUT_DIR);
 
 // Languages DaLang ships. Chinese has no transforms file upstream.
@@ -41,6 +40,8 @@ const failed = [];
 for (const src of sources) {
     const name    = basename(src, '.js');           // e.g. japanese-transforms
     const outFile = resolve(OUT_DIR, `${name}.json`);
+    // One file per language: imports of the same URL return Node's cached module of the previous language
+    const TMP     = resolve(__dirname, `temp-transforms-${name}.js`);
 
     try {
         // ── 1 & 2. Patch the import path ────────────────────────────────────
@@ -52,7 +53,7 @@ for (const src of sources) {
         writeFileSync(TMP, source, 'utf8');
 
         // ── 3. Dynamic import (cache-busted) ────────────────────────────────
-        const tmpUrl = pathToFileURL(TMP).href + `?v=${Date.now()}`;
+        const tmpUrl = pathToFileURL(TMP).href;
         const mod = await import(tmpUrl);
 
         // ── 4. Find the first exported object and serialise ──────────────────
