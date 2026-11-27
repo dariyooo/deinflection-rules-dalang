@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
 _commit: v0.4.0
-_src_path: gh:dariyooo/dalang-dict-utils
+_src_path: gh:dariyooo/dalang-dict-authoring
 committed_outputs: rules tests
 dalang_dict_utils_tag: v0.4.0
 description: Yomitan's deinflection rules as JSON for DaKanji
