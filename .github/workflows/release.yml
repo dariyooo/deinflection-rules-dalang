@@ -9,13 +9,13 @@ permissions:
 
 jobs:
   ci:
-    uses: dariyooo/dalang-dict-authoring/.github/workflows/dict-ci.yml@v0.4.0
+    uses: dariyooo/dalang-dict-authoring/.github/workflows/dict-ci.yml@v0.4.2
     with:
       node-version: "22"
 
   release:
     needs: ci
-    uses: dariyooo/dalang-dict-authoring/.github/workflows/dict-release.yml@v0.4.0
+    uses: dariyooo/dalang-dict-authoring/.github/workflows/dict-release.yml@v0.4.2
     with:
       node-version: "22"
       commit-paths: "sources.lock.json rules tests"
