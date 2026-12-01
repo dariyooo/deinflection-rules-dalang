@@ -22,8 +22,8 @@ wheels = [
 
 [[package]]
 name = "dalang-dict-utils"
-version = "0.5.0"
-source = { git = "https://github.com/dariyooo/dalang-dict-authoring?tag=v0.5.0#1cc872d81c5799eec43018f4761913041e64d240" }
+version = "0.6.0"
+source = { git = "https://github.com/dariyooo/dalang-dict-authoring?tag=v0.6.0#e020015ef92cbea9a2d3f9cdc9db5c1d23d57bba" }
 dependencies = [
     { name = "jsonschema" },
 ]
@@ -44,7 +44,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "dalang-dict-utils", git = "https://github.com/dariyooo/dalang-dict-authoring?tag=v0.5.0" }]
+requires-dist = [{ name = "dalang-dict-utils", git = "https://github.com/dariyooo/dalang-dict-authoring?tag=v0.6.0" }]
 
 [package.metadata.requires-dev]
 dev = [

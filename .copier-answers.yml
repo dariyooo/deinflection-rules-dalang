@@ -1,9 +1,10 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: v0.5.0
+_commit: v0.6.0
 _src_path: gh:dariyooo/dalang-dict-authoring
 committed_outputs: rules tests
-dalang_dict_utils_tag: v0.5.0
+dalang_dict_utils_tag: v0.6.0
 description: Yomitan's deinflection rules as JSON for DaKanji
+external_release: false
 github_owner: dariyooo
 module_name: deinflection_rules
 node_version: '22'

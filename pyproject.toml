@@ -19,7 +19,7 @@ dev = [
 package = false
 
 [tool.uv.sources]
-dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-authoring", tag = "v0.5.0" }
+dalang-dict-utils = { git = "https://github.com/dariyooo/dalang-dict-authoring", tag = "v0.6.0" }
 
 [tool.ruff]
 line-length = 120
