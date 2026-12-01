@@ -5,16 +5,16 @@ import subprocess
 import tarfile
 from pathlib import Path
 
-from dalang_dict import GitHubRepo, fetch, package_assets
+from dalang_dict import GitHubRepo, build_index, fetch, package_dictionary
 
-PACKAGE = "deinflection-rules"
+GITHUB_REPO = "dariyooo/deinflection-rules-dalang"
 MODULE_DIR = Path(__file__).parent
 YOMITAN_DIR = Path("tmp/yomitan")
 # Committed: DaKanji reads `rules/japanese-transforms.json` and `tests/japanese-transforms.json` through its submodule
 RULES_DIR = Path("rules")
 TESTS_DIR = Path("tests")
 TRANSFORMS_GLOB = "*-transforms.json"
-# Rule types DaLang reads, see `dalang_dict.validate.SUPPORTED_RULE_TYPES`
+# Rule types DaLang reads, it skips the others (regex rules Yomitan names `other`)
 SUPPORTED_RULE_TYPES = {"suffix", "prefix", "wholeWord"}
 
 # Locked to the latest commit changing the transforms or their tests in sources.lock.json,
@@ -75,11 +75,29 @@ def fix_rules(rules_dir: Path) -> None:
             print(f"{path.name}: {marked} rules without data marked as unsupported")
 
 
+def package_language(path: Path) -> None:
+    """Packages `{language}-transforms.json` as the dictionary `{language}-transforms.zip` of format
+    `dakanji-deinflection-rules`."""
+    name = path.stem
+    language = json.loads(path.read_text(encoding="utf-8"))["language"]
+    index = build_index(
+        "Deinflection rules",
+        GITHUB_REPO,
+        name,
+        author="Yomitan authors",
+        url=f"https://github.com/{GITHUB_REPO}",
+        description="Yomitan's deinflection rules as JSON for DaKanji",
+        attribution="Derived from the language transforms of Yomitan (GPL-3.0), https://github.com/yomidevs/yomitan",
+        sourceLanguage=language,
+    )
+    package_dictionary(name, index, {}, extra_files={path.name: path}, format="dakanji-deinflection-rules")
+
+
 def main() -> None:
     yomitan_dir = extract_yomitan(fetch(YOMITAN), YOMITAN_DIR)
     run_converter("convert.js", yomitan_dir, RULES_DIR)
     run_converter("convert-tests.js", yomitan_dir, TESTS_DIR)
     fix_rules(RULES_DIR)
 
-    rules = {path.name: path for path in sorted(RULES_DIR.glob(TRANSFORMS_GLOB))}
-    package_assets(PACKAGE, rules, "yomitan-deinflection-rules")
+    for path in sorted(RULES_DIR.glob(TRANSFORMS_GLOB)):
+        package_language(path)
